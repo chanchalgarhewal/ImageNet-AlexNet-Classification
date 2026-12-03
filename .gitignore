@@ -1,0 +1,8 @@
+Dataset/
+Results/
+.vscode/
+__pycache__/
+*.pyc
+Model/alexnet_5000.pth
+Model/alexnet_corrected.pth
+Model/alexnet_epoch1.pth
