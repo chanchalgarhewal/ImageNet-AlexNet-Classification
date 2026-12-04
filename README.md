@@ -198,5 +198,9 @@ Chanchal Garhewal
 
 B.Tech – Computer Science and Engineering (AI \& ML)
 
+## Live Demo
 
+Try the deployed application here:
+
+[ImageNet100 Image Classification – Streamlit App](https://imagenet-alexnet-classificat-rppdt5yrwbrbvhpxtt9eyh.streamlit.app/)
 
