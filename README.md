@@ -1,8 +1,8 @@
-\# ImageNet100 Image Classification Using AlexNet and Decision Tree
+# ImageNet100 Image Classification Using AlexNet and Decision Tree
 
 
 
-\## 1. Project Overview
+## 1. Project Overview
 
 This project focuses on image classification using the ImageNet100 dataset. It uses a Convolutional Neural Network (CNN) called AlexNet and compares its performance with a Decision Tree classifier.
 
@@ -12,115 +12,109 @@ A Streamlit web application is also developed to allow users to upload an image 
 
 
 
-\## 2. Objectives
+## 2. Objectives
 
-\- To understand image classification using deep learning.
+- To understand image classification using deep learning.
 
-\- To preprocess and organize the ImageNet100 dataset.
+- To preprocess and organize the ImageNet100 dataset.
 
-\- To train an AlexNet model for 100 image classes.
+- To train an AlexNet model for 100 image classes.
 
-\- To extract features using AlexNet.
+- To extract features using AlexNet.
 
-\- To train a Decision Tree classifier using extracted features.
+- To train a Decision Tree classifier using extracted features.
 
-\- To compare the performance of both models.
+- To compare the performance of both models.
 
-\- To develop an interactive Streamlit application.
+- To develop an interactive Streamlit application.
 
 
 
-\## 3. Dataset
+## 3. Dataset
 
 Dataset: ImageNet100
 
 
 
-\- Number of classes: 100
+- Number of classes: 100
 
-\- Training images: 130,000
+- Training images: 130,000
 
-\- Validation images: 5,000
+- Validation images: 5,000
 
-\- Image size: 224 × 224 pixels
-
-
-
-\## 4. Technologies Used
-
-\- Python
-
-\- PyTorch
-
-\- Torchvision
-
-\- Scikit-learn
-
-\- Streamlit
-
-\- Matplotlib
-
-\- Pillow
+- Image size: 224 × 224 pixels
 
 
 
-\## 5. Methodology
+## 4. Technologies Used
+
+- Python
+
+- PyTorch
+
+- Torchvision
+
+- Scikit-learn
+
+- Streamlit
+
+- Matplotlib
+
+- Pillow
 
 
 
-\### Data Preprocessing
+## 5. Methodology
+
+
+
+### Data Preprocessing
 
 Images are resized to 224 × 224 pixels, converted into tensors, and normalized using ImageNet mean and standard deviation.
 
 
 
-\### AlexNet
+### AlexNet
 
 AlexNet is a Convolutional Neural Network used for image classification. It learns image features through convolutional and fully connected layers.
 
 
 
-\### Feature Extraction
+### Feature Extraction
 
 The trained AlexNet model extracts 4096-dimensional features from images. These features are used as input to the Decision Tree classifier.
 
 
 
-\### Decision Tree
+### Decision Tree
 
 A Decision Tree classifier is trained using the extracted AlexNet features to perform image classification.
 
 
 
-\## 6. Model Comparison
+## 6. Model Comparison
 
 
 
 Both models were evaluated on the same selected validation subset of 500 images.
 
 
-
 | Model | Accuracy |
-
 |---|---:|
-
 | AlexNet | 47.80% |
-
 | Decision Tree | 9.60% |
-
-
 
 AlexNet achieved higher accuracy than the feature-based Decision Tree on this evaluation subset.
 
 
 
-\## 7. Results
+## 7. Results
 
 The model comparison graph is available in the Results folder.
 
 
 
-\## 8. Streamlit Application
+## 8. Streamlit Application
 
 The project includes a Streamlit application where users can upload an image and view the model's prediction and confidence scores.
 
@@ -138,7 +132,7 @@ python -m streamlit run Code/app.py
 
 
 
-\## 9. Installation
+## 9. Installation
 
 
 
@@ -178,25 +172,25 @@ python -m streamlit run Code/app.py
 
 
 
-\## 10. Future Scope
+## 10. Future Scope
 
-\- Expand the project to 500 image classes.
+- Expand the project to 500 image classes.
 
-\- Improve model accuracy.
+- Improve model accuracy.
 
-\- Experiment with other deep learning architectures.
+- Experiment with other deep learning architectures.
 
-\- Improve feature extraction and classification performance.
+- Improve feature extraction and classification performance.
 
 
 
-\## 11. Author
+## 11. Author
 
 Chanchal Garhewal
 
 
 
-B.Tech – Computer Science and Engineering (AI \& ML)
+B.Tech – Computer Science and Engineering (AI & ML)
 
 ## Live Demo
 
