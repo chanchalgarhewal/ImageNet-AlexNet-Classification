@@ -1,0 +1,2 @@
+AlexNet Accuracy: 47.80%
+Decision Tree Accuracy: 1.60%
